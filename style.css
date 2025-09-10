@@ -1,0 +1,118 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, rgb(138, 134, 195), rgb(168, 108, 177), rgb(255, 142, 187));
+    display: flex;
+    justify-content: center;
+}
+
+.all {
+
+
+    text-align: center;
+}
+
+.hero {
+    padding: 40px;
+    font-size: 40px;
+    text-align: center;
+    /* color: rgba(70, 29, 142, 0.905); */
+    background: linear-gradient(90deg, #00f5a0, #00d9f5, #0083f5);
+   background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.choice {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.btn:hover {
+    box-shadow: 0 10px 15px rgb(220, 151, 230);
+    transform: translate(-5px);
+}
+
+.btn {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(to right, rgb(56, 162, 7), pink, rgb(18, 231, 149));
+    color: rgb(6, 6, 6);
+    font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+#Restart {
+    margin: 50px;
+    height: 40px;
+    width: 100px;
+    border: none;
+    border-radius: 20%;
+    background: linear-gradient(to right, rgb(162, 7, 7), rgb(222, 66, 42), rgb(202, 13, 19));
+    transition: transform 0.3s ease;
+    font-size: 15px;
+
+}
+
+#Restart:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgb(157, 7, 7);
+    transition: 0.3s;
+}
+
+#rk {
+    background-image: url(download.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#ppr {
+    background-image: url(paper.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#scr {
+    background-image: url(scissor.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.display {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    text-align: center;
+
+}
+
+.displayplayer,
+.displaycom {
+    background: linear-gradient(90deg, #083441, #063f84, #29054d, #660274);
+
+
+  /* Optional for better support across browsers */
+  background-clip: text;
+  color: transparent;
+}
+
+#result {
+    color: red;
+}

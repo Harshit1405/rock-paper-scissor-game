@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="all">
+
+        <h1 class="hero">Rock Paper Scissors</h1>
+        <div class="choice">
+            <div class="choicebtn">
+                <button class="btn" id="rk" onclick="playGame('Rock')"></button>
+                <h3>Rock</h3>
+            </div>
+            <div class="choicebtn">
+                <button class="btn" id="ppr" onclick="playGame('Paper')"></button>
+                <h3>Paper</h3>
+            </div>
+
+            <div class="choicebtn">
+                <button class="btn" id="scr" onclick="playGame('Scissor')"></button>
+                <h3>Scissor</h3>
+            </div>
+
+        </div>
+        <button id="Restart">Restart Game</button>
+        <div class="display">
+            <div class="displayplayer">
+                <h1 id="playerchoice">Playerchoice:</h1>
+                <h1 id="playerscr">Playerscore:</h1>
+            </div>
+            <h1 id="result"></h1>
+            <div class="displaycom">
+                <h1 id="computerchoice">Computerchoice:</h1>
+                <h1 id="computerscr">Computerscore:</h1>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
